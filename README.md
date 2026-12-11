@@ -9,6 +9,10 @@
   <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D contribution graph" width="100%">
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/syedhamza01/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
+
 ## About me
 - Fourth-year B.Sc. Computer Systems Engineering student at the University of Engineering and Technology (UET) Peshawar
 - Working on my final-year project: a multi-agent vision-language model framework for crop disease diagnosis
