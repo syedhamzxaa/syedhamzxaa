@@ -43,6 +43,7 @@ Also: librosa, Verilog HDL, FPGA (Vivado, ISE, ModelSim), ESP32, Arduino, MSP430
 | Project | What it is | Tech |
 |---------|------------|------|
 | [multimodal-speech-emotion-recognition](https://github.com/syedhamzxaa/multimodal-speech-emotion-recognition) | Recognises emotion from speech and its transcript, with a dashboard to try it | Python, PyTorch, Streamlit |
+| [real-time-object-tracking-analytics](https://github.com/syedhamzxaa/real-time-object-tracking-analytics) | Detects and tracks objects in video, with counts, paths and heatmaps in a dashboard | Python, YOLO, OpenCV, Streamlit |
 | [hand-gesture-finger-counter](https://github.com/syedhamzxaa/hand-gesture-finger-counter) | Webcam hand detection that counts fingers and recognises gestures | C++, OpenCV |
 | [breakout-fpga-verilog](https://github.com/syedhamzxaa/breakout-fpga-verilog) | Breakout game built fully in hardware with VGA output on a Spartan-6 FPGA | Verilog, ISE |
 | [dental-clinic-laravel](https://github.com/syedhamzxaa/dental-clinic-laravel) | Dental clinic appointment system with patient, dentist and admin roles (group project) | Laravel, MySQL |
